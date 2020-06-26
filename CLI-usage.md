@@ -54,7 +54,7 @@ Tasks available from this directory:
 ### Create
 `dotnet do --create`
 
-This creates a new tasks file (dotnet-tasks.yml) in the current directory - prepopulated with a single sample task named `echo` that when run prints "Hello World" - you can then use this new tasks file as a template for your own tasks. If a tasks file already exists in this directory this command will fail. 
+This creates a new tasks file (dotnet-tasks.yml) in the current directory - prepopulated with a single sample task named `echo` that when run prints "Hello World" - you can then use this new tasks file as a template for your own tasks. If a tasks file already exists in this directory this option will fail. 
 
 ```
 $ dotnet do --create
