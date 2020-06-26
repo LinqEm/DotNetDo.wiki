@@ -1,7 +1,9 @@
 You can either run a task or provide a `--option`. 
 
-  dotnet do <task>
-  dotnet do <option>
+```
+dotnet do <task>
+dotnet do <option>
+```
 
 ## Task
 `dotnet do <task>`
