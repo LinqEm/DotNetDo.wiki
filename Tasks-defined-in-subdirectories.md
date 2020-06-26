@@ -1,4 +1,4 @@
-A tasks file (dotnet-tasks.yml) makes tasks available to that directory and all directories within it. If you wish to add extra tasks or override a task definition in a sub-directory you may add another tasks file (dotnet-tasks.yml) to that sub-directory. 
+A tasks file (dotnet-tasks.yml) makes tasks available to that directory and all directories within it. If you wish to add extra tasks or override a task definition in a subdirectory you may add another tasks file (dotnet-tasks.yml) to that sub-directory. 
 
 ## Adding additional tasks for a sub-directory
 
@@ -9,11 +9,11 @@ Tasks available from this directory:
   build             Builds the entire application stack.
   run, start        Builds and runs the entire application stack. 
 ```
-To do add additional tasks called `build-tests` for a "tests" sub-directory, navigate to "tests" sub-directory and execute:
+To do add additional tasks called `build-tests` for a "tests" subdirectory, navigate to "tests" subdirectory and execute:
 ```
 dotnet do --create
 ```
-then modify the created dotnet-tasks.yml file to add the task:
+Then modify the created dotnet-tasks.yml file to add the task:
 ```yaml
 tasks:
   - name: build-tests
@@ -21,7 +21,7 @@ tasks:
   - run: dotnet build tests.csproj
   - working-directory: ./
 ```
-The new task will now be available from the "tests" directory and it's sub-directories and not it's parent or sibling directories. 
+The new task will now be available from the "tests" directory and it's subdirectories and not it's parent or sibling directories. 
 ```
 ~/project/tests$ dotnet do --list
 Tasks available from this directory:
@@ -39,7 +39,7 @@ Tasks available from this directory:
   build             Builds the entire application stack.
   run, start        Builds and runs the entire application stack. 
 ```
-To override the `run` task for a "tests" sub-directory, navigate to "tests" sub-directory and execute:
+To override the `run` task for a "tests" subdirectory, navigate to "tests" subdirectory and execute:
 ```
 dotnet do --create
 ```
@@ -51,7 +51,7 @@ tasks:
   - run: dotnet run tests.csproj
   - working-directory: ./
 ```
-The new task will now be available from the "tests" directory and it's sub-directories and not it's parent or sibling directories, furthermore, the existing `run` task name is reassigned to the task define in this directory. 
+The new task will now be available from the "tests" directory and it's subdirectories and not it's parent or sibling directories, furthermore, the existing `run` task name is reassigned to the task define in this directory. 
 ```
 ~/project/tests$ dotnet do --list
 Tasks available from this directory:
