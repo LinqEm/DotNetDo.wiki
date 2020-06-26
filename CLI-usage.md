@@ -1,4 +1,4 @@
-You can either run a task or provide a `--option`. 
+You can either run a task or provide an `--option`. 
 
 ```
 dotnet do <task>
